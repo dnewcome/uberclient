@@ -137,11 +137,11 @@
       <file src="Config.js" />
       <file src="ModalDialog.js" />
       <file src="Dialogs.js" />
-      <file src="drag.js" />
+      <file src="Drag.js" />
       <file src="HashArray.js" />
       <file src="KeyCode.js" />
       <file src="Cookies.js" />
-      <file src="util.js" />
+      <file src="Util.js" />
       <file src="DateFormat.js" />
       <file src="XmlHttpRequests.js" />
       <file src="TemplateManager.js" />
@@ -189,8 +189,8 @@
   <stylesheets>
     <development>
       <file src="sprite.css" />
-      <file src="menu.css" />
-      <file src="drag.css" />
+      <file src="Menu.css" />
+      <file src="Drag.css" />
       <file src="ModalDialog.css" />
       <file src="TopStatus.css" />
       <file src="../Behaviors/Behaviors.css" />
@@ -199,7 +199,7 @@
       <file src="accordian.css" />
       <!-- notepad.css and NoteText.css must be last! It has all the general CSS that overrides everything -->
       <file src="NoteText.css" />
-      <file src="notepad.css" />
+      <file src="Notepad.css" />
     </development>
     <production>
     </production>    

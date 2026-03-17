@@ -1,0 +1,11 @@
+{
+  "port": 3000,
+  "version": "1.0",
+  "cacheUpdateMode": "ticks",
+  "jsSubSection": "development",
+  "sessionCookieName": "UberSID",
+  "loginUrl": "/login",
+  "authRequired": false,
+  "defaultUsername": "guest",
+  "defaultSID": ""
+}

@@ -133,13 +133,19 @@ DOMElement.applyUIEvent = function( in_objDOMElement, in_objEvent )
 
 DOMElement.applyKeyEvent = function( in_objDOMElement, in_objEvent )
 {
-    var objEvent = in_objDOMElement.ownerDocument.createEvent("KeyboardEvent");
-    objEvent.initKeyEvent( in_objEvent.type, in_objEvent.bubbles, 
-                        in_objEvent.cancelable, in_objDOMElement.ownerDocument.defaultView, 
-                        in_objEvent.ctrlKey, in_objEvent.altKey, in_objEvent.shiftKey, 
-                        in_objEvent.metaKey, in_objEvent.keyCode, in_objEvent.charCodeArg );
+    var objEvent = new KeyboardEvent( in_objEvent.type, {
+        bubbles:    in_objEvent.bubbles,
+        cancelable: in_objEvent.cancelable,
+        view:       in_objDOMElement.ownerDocument.defaultView,
+        ctrlKey:    in_objEvent.ctrlKey,
+        altKey:     in_objEvent.altKey,
+        shiftKey:   in_objEvent.shiftKey,
+        metaKey:    in_objEvent.metaKey,
+        keyCode:    in_objEvent.keyCode,
+        charCode:   in_objEvent.charCodeArg
+    } );
 
-    return objEvent;                        
+    return objEvent;
 };
 
 DOMElement.applyMouseEvent = function( in_objDOMElement, in_objEvent )
